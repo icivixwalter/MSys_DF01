@@ -85,7 +85,7 @@
 @ECHO. IMPOSTO I $PARAMETRI SU TUTTO IL FILE e qui possono essere cambiati e
 @ECHO. di seguito puoi cambiare questo percorso path per una sostituzione collettiva:
 @ECHO.
-@ECHO. cambia questo parametro ---------:    c:\CASA\LINGUAGGI\ACCESS\PROGETTI_MDB\MSYS\MSys_DF01\
+@ECHO. cambia questo parametro ---------:    c:\CASA\LINGUAGGI\ACCESS\PROGETTI_MDB\MSYS\02_MODELLO_DF\MSys_DF01\
 @ECHO.
 @ECHO. cambia questo parametro ---------:    _MSys_DF01
 @ECHO.
@@ -96,9 +96,9 @@
 @ECHO.
 @ECHO.                                  effetto sostituzione collettivo
 @ECHO. --------------------------------------------------------------------------------------------------------
-@ECHO. LA PATH DI DESTINAZIONE PER I SALVATAGGI     =  c:\CASA\LINGUAGGI\ACCESS\PROGETTI_MDB\MSYS\MSys_DF01\%CARTELLA_SALVATAGGI_S%
-@ECHO. LA CARTELLA SALVATAGGI CREATA O ESISTENTE    =  c:\CASA\LINGUAGGI\ACCESS\PROGETTI_MDB\MSYS\MSys_DF01\AA_SALVATAGGI\
-@ECHO. LA PATH DI PARTENZA                          =  c:\CASA\LINGUAGGI\ACCESS\PROGETTI_MDB\MSYS\MSys_DF01\
+@ECHO. LA PATH DI DESTINAZIONE PER I SALVATAGGI     =  c:\CASA\LINGUAGGI\ACCESS\PROGETTI_MDB\MSYS\02_MODELLO_DF\MSys_DF01\%CARTELLA_SALVATAGGI_S%
+@ECHO. LA CARTELLA SALVATAGGI CREATA O ESISTENTE    =  c:\CASA\LINGUAGGI\ACCESS\PROGETTI_MDB\MSYS\02_MODELLO_DF\MSys_DF01\AA_SALVATAGGI\
+@ECHO. LA PATH DI PARTENZA                          =  c:\CASA\LINGUAGGI\ACCESS\PROGETTI_MDB\MSYS\02_MODELLO_DF\MSys_DF01\
 @ECHO. FILE 7ZIP, RAR DI SALVATAGGIO                =  ZIP_SALVATAGGI_MSys_DF01
 @ECHO. LISTA FILE UTILIZZATA                        =  Zip_N70_ElencoFile.txt
 @ECHO. --------------------------------------------------------------------------------------------------------
@@ -109,7 +109,7 @@
 @REM ================================================================================================
 @SET "t=0"
 @SET "CARTELLA_SALVATAGGI_S=AA_SALVATAGGI"
-@SET "PATH_PART_S=c:\CASA\LINGUAGGI\ACCESS\PROGETTI_MDB\MSYS\MSys_DF01\"
+@SET "PATH_PART_S=c:\CASA\LINGUAGGI\ACCESS\PROGETTI_MDB\MSYS\02_MODELLO_DF\MSys_DF01\"
 @SET "PATH_DEST_S=%PATH_PART_S%\%CARTELLA_SALVATAGGI_S%"
 @SET "FILE_S=ZIP_SALVATAGGI_MSys_DF01"
 @SET "LISTA_FILE_S=Zip_N70_ElencoFile.txt"
